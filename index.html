@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MoneyWise – Pocket Money & Savings Tracker</title>
+<meta name="description" content="MoneyWise is a pocket money and savings tracker for students.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AA%99%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><div class="logo">Money<span>Wise</span> 🪙</div><div class="sub">Pocket money &amp; savings tracker</div></div>
+  <div style="display:flex;gap:8px"><button class="btn ghost sm" id="theme" aria-label="Toggle dark mode">🌓</button><button class="btn ghost sm" id="sample">Load sample data</button></div>
+</header>
+
+<section class="grid stats">
+  <div class="card stat bal"><div class="l">Current balance</div><div class="v" id="sBal">₹0</div></div>
+  <div class="card stat"><div class="l">Received</div><div class="v pos" id="sIn">₹0</div></div>
+  <div class="card stat"><div class="l">Spent</div><div class="v neg" id="sOut">₹0</div></div>
+</section>
+
+<section class="alerts" id="alerts" aria-live="polite"></section>
+
+<section class="grid main">
+  <div class="card">
+    <h2>🎯 Savings goal</h2>
+    <form id="goalForm" novalidate>
+      <label>What are you saving for?<input id="gName" maxlength="40" placeholder="e.g. Headphones"></label>
+      <div class="row">
+        <label>Target (₹)<input id="gAmt" type="number" inputmode="decimal" min="1" step="1" placeholder="2000"></label>
+        <label>Target date<input id="gDate" type="date"></label>
+      </div>
+      <div class="err" id="gErr"></div>
+      <button class="btn" type="submit">Save goal</button>
+    </form>
+    <div id="goalView" style="margin-top:14px"></div>
+  </div>
+
+  <div class="card">
+    <h2 id="formTitle">➕ Add an entry</h2>
+    <form id="txForm" novalidate>
+      <div class="seg" id="seg"><button type="button" class="in" data-t="in">Money in</button><button type="button" class="out on" data-t="out">Money out</button></div>
+      <div class="row">
+        <label>Date<input id="fDate" type="date"></label>
+        <label>Amount (₹)<input id="fAmt" type="number" inputmode="decimal" step="0.01" placeholder="0"></label>
+      </div>
+      <label>Category<select id="fCat"></select></label>
+      <label>Note (optional)<input id="fNote" maxlength="60" placeholder="e.g. Samosa after class"></label>
+      <div class="err" id="fErr"></div>
+      <div style="display:flex;gap:8px"><button class="btn" id="fSave" type="submit" style="flex:1">Add entry</button><button class="btn ghost" id="fCancel" type="button" hidden>Cancel</button></div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>📊 Spending by category</h2>
+    <div id="chart"></div>
+  </div>
+
+  <div class="card">
+    <h2>🔥 Habits</h2>
+    <div id="habits"></div>
+  </div>
+
+  <div class="card">
+    <h2>📅 Monthly budget</h2>
+    <form id="budgetForm" novalidate>
+      <label>Budget for this month (₹)<input id="bAmt" type="number" inputmode="decimal" min="1" step="1" placeholder="1500"></label>
+      <div class="err" id="bErr"></div>
+      <div style="display:flex;gap:8px"><button class="btn" type="submit" style="flex:1">Save budget</button><button class="btn ghost" id="bClear" type="button">Clear</button></div>
+    </form>
+    <div id="budgetView" style="margin-top:14px"></div>
+  </div>
+
+  <div class="card">
+    <h2>🏅 Milestones &amp; badges</h2>
+    <div id="badges"></div>
+  </div>
+
+  <div class="card full">
+    <h2>🧠 Money coach</h2>
+    <div id="coach"></div>
+  </div>
+
+  <div class="card full">
+    <h2>🧾 History <span class="pill" id="count"></span></h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search notes or categories…" aria-label="Search">
+      <select id="fc" aria-label="Filter by category"></select>
+      <input id="ff" type="date" aria-label="From date">
+      <input id="ft" type="date" aria-label="To date">
+    </div>
+    <div class="list" id="list"></div>
+  </div>
+</section>
+<p class="sub" style="text-align:center;margin:20px 0">Your data stays in this browser. Sample data is fictional.</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
