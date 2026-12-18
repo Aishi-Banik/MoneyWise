@@ -2,8 +2,8 @@
 
 A browser-based money tracker for students (IAIB 2026 project). Record pocket money received and expenses, see where your money goes, and track progress toward a savings goal with a target date.
 
-**Live app:** _paste your public link here_
-**Demo video:** _paste your unlisted YouTube / Drive link here_
+**Live app:** https://aishi-banik.github.io/MoneyWise/
+**Demo video:** https://drive.google.com/file/d/1wE2O66Bh09DQ81B97vJwS8M8cuYHjvpz/view?usp=sharing
 
 ## Who it helps
 Students who receive pocket money and want a clear picture of their spending, and a simple daily saving target for something they want to buy (for example, headphones by 31 January).
@@ -66,10 +66,12 @@ Push these files to a public GitHub repository, then enable **GitHub Pages** (Se
 All data stays in your browser. There is no login, backend or tracking. Sample data is fictional. No passwords, API keys or secrets are included in this repository.
 
 ## Screenshots
-_Add screenshots here (dashboard, add-entry form, history with filters, mobile view)._
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/7f07c785-ff78-41df-82b8-3484b97cfa22" />
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/26bef87d-b5ec-4a22-8073-56138323d14e" />
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/062723f9-f972-42c6-b4ca-a2a2184425db" />
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/553e3558-2ffe-4dca-947f-db72c052970e" />
 
 ## What I would add next
 - Per-category budgets
 - Export and import of data as CSV
 - Recurring entries such as weekly pocket money
-- Connecting the money coach to a language model through a small backend, keeping API keys off the public repo
