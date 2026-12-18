@@ -3,6 +3,7 @@
 A browser-based money tracker for students (IAIB 2026 project). Record pocket money received and expenses, see where your money goes, and track progress toward a savings goal with a target date.
 
 **Live app:** https://aishi-banik.github.io/MoneyWise/
+
 **Demo video:** https://drive.google.com/file/d/1wE2O66Bh09DQ81B97vJwS8M8cuYHjvpz/view?usp=sharing
 
 ## Who it helps
@@ -60,7 +61,7 @@ Push these files to a public GitHub repository, then enable **GitHub Pages** (Se
 - **AI tool:** Claude (Anthropic), used to help design and write the code
 - **Libraries:** none. Plain HTML, CSS and JavaScript. The chart is drawn with inline SVG.
 - **Storage:** browser `localStorage`
-- **Hosting:** GitHub Pages (or your chosen host)
+- **Hosting:** GitHub Pages
 
 ## Data and privacy
 All data stays in your browser. There is no login, backend or tracking. Sample data is fictional. No passwords, API keys or secrets are included in this repository.
